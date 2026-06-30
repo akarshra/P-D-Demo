@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="P&D EVENTS - Planning Events Of Your Dream. Award-winning luxury event planner specializing in weddings, birthdays, baby showers, dates, and customized decorations.">
+    <title>P&D EVENTS | Luxury Event Planner & Decorator</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=1.2">
+</head>
+<body>
+
+    <!-- Cinematic Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="luxury-monogram">
+                <img src="assets/logo.png" alt="P&D EVENTS Logo" class="preloader-logo" style="height: 120px; width: auto; object-fit: contain;">
+            </div>
+            <div class="preloader-divider"></div>
+            <h2 class="preloader-title">P&D EVENTS</h2>
+            <p class="preloader-subtitle">Planning Events Of Your Dream</p>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor Glow (Desktop Only) -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div id="scroll-progress" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Header / Desktop Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#hero" class="logo">
+                <img src="assets/logo.png" alt="P&D EVENTS Logo" class="logo-img" style="height: 60px; width: auto; object-fit: contain;">
+            </a>
+            
+            <nav class="desktop-nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-gold btn-nav">
+                    <span>Plan Your Dream Event</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <img src="assets/logo.png" alt="P&D EVENTS Logo" class="drawer-logo" style="height: 50px; width: auto; object-fit: contain;">
+            <button class="drawer-close" aria-label="Close Menu">&times;</button>
+        </div>
+        <ul class="drawer-list">
+            <li><a href="#hero" class="drawer-link">Home</a></li>
+            <li><a href="#about" class="drawer-link">About</a></li>
+            <li><a href="#services" class="drawer-link">Services</a></li>
+            <li><a href="#gallery" class="drawer-link">Gallery</a></li>
+            <li><a href="#testimonials" class="drawer-link">Testimonials</a></li>
+            <li><a href="#contact" class="drawer-link">Contact</a></li>
+        </ul>
+        <div class="drawer-footer">
+            <a href="tel:+917990159381" class="drawer-phone">Call Us: +91 7990159381</a>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg">
+                <img src="assets/hero.png" alt="Luxury Wedding Stage Background" class="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <!-- Sparkles and Floating Floral Elements (Pure CSS Animated) -->
+            <div class="sparkles-container">
+                <div class="sparkle sparkle-1">✦</div>
+                <div class="sparkle sparkle-2">✦</div>
+                <div class="sparkle sparkle-3">✦</div>
+                <div class="sparkle sparkle-4">✦</div>
+            </div>
+            
+            <div class="floral-container">
+                <svg class="floral-svg floral-1" viewBox="0 0 100 100" fill="currentColor">
+                    <path d="M50,15 C55,30 65,35 80,35 C65,40 55,45 50,60 C45,45 35,40 20,35 C35,35 45,30 50,15 Z" />
+                </svg>
+                <svg class="floral-svg floral-2" viewBox="0 0 100 100" fill="currentColor">
+                    <path d="M50,15 C52,25 58,28 65,28 C58,30 52,33 50,45 C48,33 42,30 35,28 C42,28 48,25 50,15 Z" />
+                </svg>
+            </div>
+
+            <div class="hero-content-wrapper">
+                <div class="hero-content">
+                    <div class="hero-badge reveal-text">
+                        <span>P&D EVENTS • THE ART OF CELEBRATION</span>
+                    </div>
+                    <h1 class="hero-title reveal-text-delay">
+                        Turning Your Dream <br><span class="text-gold font-serif italic">Celebration</span> Into Reality
+                    </h1>
+                    <p class="hero-subtitle reveal-text-delay-2">
+                        From intimate moments to grand celebrations, we create unforgettable experiences with elegance, creativity, and attention to every detail.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-gold btn-lg cta-btn">
+                            <span>Book Consultation</span>
+                        </a>
+                        <a href="#services" class="btn btn-outline-white btn-lg">
+                            <span>Explore Services</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Left: Text content -->
+                    <div class="about-text-col fade-in-up">
+                        <span class="section-badge">OUR STORY</span>
+                        <h2 class="section-title">Crafting Unforgettable Memories With Perfect Elegance</h2>
+                        <p class="about-description">
+                            At P&D EVENTS, we believe that every milestone in life deserves to be celebrated with grandeur and absolute beauty. As premier luxury planners, we take the stress out of event planning and infuse it with artistic flair, seamless coordination, and timeless styling.
+                        </p>
+                        <p class="about-description">
+                            Whether it's a romantic wedding of your dreams, an intimate anniversary celebration, or a beautifully customized baby shower, our design team curates every element to express your unique personality and vision.
+                        </p>
+                        
+                        <!-- Animated Counters -->
+                        <div class="counter-grid">
+                            <div class="counter-card">
+                                <span class="counter-num" data-target="500">0</span><span class="counter-plus">+</span>
+                                <span class="counter-label">Events Planned</span>
+                            </div>
+                            <div class="counter-card">
+                                <span class="counter-num" data-target="8">0</span><span class="counter-plus">+</span>
+                                <span class="counter-label">Categories</span>
+                            </div>
+                            <div class="counter-card">
+                                <span class="counter-num" data-target="100">0</span><span class="counter-plus">%</span>
+                                <span class="counter-label">Happy Clients</span>
+                            </div>
+                            <div class="counter-card">
+                                <span class="counter-num" data-target="12">0</span><span class="counter-plus">+</span>
+                                <span class="counter-label">Designers</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Story Image Frame -->
+                    <div class="about-img-col">
+                        <div class="about-image-frame fade-in-up-delay">
+                            <img src="assets/about.png" alt="Luxury Dinner Table Arrangement" class="about-img">
+                            <div class="frame-border"></div>
+                            <div class="frame-tagline">
+                                <span>P&D Events</span>
+                                <strong>Est. 2020</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">EXQUISITE SERVICES</span>
+                    <h2 class="section-title">Designed for Your Most Special Days</h2>
+                    <p class="section-subtitle">We transform your ideas into meticulously executed, visually stunning experiences.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1: Luxury Weddings -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Luxury Weddings</h3>
+                        <p class="service-text">Complete planning, decor, and styling for a spectacular wedding. We shape your fairytale from start to finish.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: Birthday Celebrations -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5a3 3 0 10-3 3h3zm0-3c1.657 0 3 .895 3 2s-1.343 2-3 2M9 8h6m-6 3h6m-7 4h8M5 21h14a2 2 0 002-2V11a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Birthday Celebrations</h3>
+                        <p class="service-text">Bespoke thematic adult and milestone birthday setups with premium bars, lighting, and entertainment.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 3: Baby Showers -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 21m3.61-.496L12 17m2.187 3.904l.813-5.096M6.228 6.228A10.45 10.45 0 0112 4.5c4.756 0 8.773 3.162 10.065 7.498a10.523 10.523 0 01-4.293 5.774M6.228 6.228A10.45 10.45 0 004.5 12c0 4.756 3.162 8.773 7.498 10.065a10.523 10.523 0 005.774-4.293M6.228 6.228L3 3m18 18l-3-3" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Baby Showers</h3>
+                        <p class="service-text">Chic, whimsical floral designs and balloon backdrops to celebrate the upcoming arrival in ultimate style.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 4: Romantic Date Nights -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m11.314 11.314l.707.707" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Romantic Date Nights</h3>
+                        <p class="service-text">Private candlelit dinners, cozy deck setups, and live music bookings for intimate luxury couples dates.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 5: Anniversary Celebrations -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499c.174-.627 1.056-.627 1.23 0l3.086 11.085c.106.381.46.638.853.638h11.666c.656 0 .928.843.42 1.261l-9.438 7.747c-.319.262-.453.68-.333 1.077l3.6 11.834c.203.666-.56 1.22-.843.791l-9.438-7.747a1.208 1.208 0 00-1.42 0l-9.438 7.747c-.283.429-1.046-.125-.843-.79l3.6-11.835c.12-.397-.014-.815-.333-1.077L.34 16.483c-.508-.418-.236-1.261.42-1.261h11.666c.392 0 .747-.257.853-.638L11.48 3.5z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Anniversary Celebrations</h3>
+                        <p class="service-text">Renewing vows or marking milestones with classic styling, photo galleries, and warm family environments.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 6: Proposal Planning -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Proposal Planning</h3>
+                        <p class="service-text">Creating the ultimate romantic setup with marquee letters ("MARRY ME"), neon signage, and photographers.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 7: Engagement Ceremonies -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Engagement Ceremonies</h3>
+                        <p class="service-text">Stunning glass stages, background designs, ring platters, and seating planning for unforgettable family gathers.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Service 8: Customized Event Decor -->
+                    <div class="service-card glass-card fade-in-up">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122A3 3 0 00.47 16.122m9.06 0a3 3 0 11-9.06 0m9.06 0l4.244-4.243a3 3 0 114.243 4.242l-4.243 4.243a3 3 0 11-4.243-4.242z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Customized Event Decor</h3>
+                        <p class="service-text">Floral installations, premium glass walls, customized entry arches, and ambient luxury lighting.</p>
+                        <div class="service-footer">
+                            <a href="#contact" class="service-link">Inquire Now &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="why-choose-us" class="why-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">THE P&D EDGE</span>
+                    <h2 class="section-title">Why Discerning Clients Choose Us</h2>
+                    <p class="section-subtitle">We merge creative brilliance with flawless execution to exceed every expectation.</p>
+                </div>
+                
+                <div class="why-grid">
+                    <!-- Column 1 -->
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">01</div>
+                        <h3 class="why-card-title">Personalized Planning</h3>
+                        <p class="why-card-text">Every detail is tailored to your taste. We do not do cookie-cutter events; we shape custom dreams.</p>
+                    </div>
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">02</div>
+                        <h3 class="why-card-title">Unique Themes</h3>
+                        <p class="why-card-text">Our styling department introduces novel aesthetics, textures, and bespoke monograms.</p>
+                    </div>
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">03</div>
+                        <h3 class="why-card-title">Professional Team</h3>
+                        <p class="why-card-text">Experienced managers, florists, fabricators, and lighting coordinators working in unison.</p>
+                    </div>
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">04</div>
+                        <h3 class="why-card-title">Premium Decorations</h3>
+                        <p class="why-card-text">We source luxury exotic flowers, high-grade linen, custom structures, and designer lights.</p>
+                    </div>
+                    
+                    <!-- Column 2 -->
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">05</div>
+                        <h3 class="why-card-title">Budget Friendly Packages</h3>
+                        <p class="why-card-text">Providing extreme luxury and visual high value while optimizing and structuring your investments.</p>
+                    </div>
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">06</div>
+                        <h3 class="why-card-title">On-Time Execution</h3>
+                        <p class="why-card-text">Strict production timelines. We handover the decorated venue hours before your guests arrive.</p>
+                    </div>
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">07</div>
+                        <h3 class="why-card-title">Creative Concepts</h3>
+                        <p class="why-card-text">Incorporating interactive projection mapping, cold fires, live artists, and dramatic reveals.</p>
+                    </div>
+                    <div class="why-card fade-in-up">
+                        <div class="why-icon-wrap">08</div>
+                        <h3 class="why-card-title">Complete Event Management</h3>
+                        <p class="why-card-text">From invites, guest hospitality, catering audits to sound and stage cleanup. You enjoy; we manage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pinterest Masonry Gallery -->
+        <section id="gallery" class="gallery-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">PORTFOLIO</span>
+                    <h2 class="section-title">Moments of Pure Perfection</h2>
+                    <p class="section-subtitle">Browse through the luxury celebrations we have had the honor of styling.</p>
+                </div>
+                
+                <!-- Category Filter Tabs -->
+                <div class="gallery-filters fade-in-up">
+                    <button class="filter-btn active" data-filter="all">All Portfolio</button>
+                    <button class="filter-btn" data-filter="weddings">Weddings</button>
+                    <button class="filter-btn" data-filter="birthdays">Birthdays</button>
+                    <button class="filter-btn" data-filter="babyshower">Baby Shower</button>
+                    <button class="filter-btn" data-filter="date-night">Date Night</button>
+                    <button class="filter-btn" data-filter="decor">Decorations</button>
+                </div>
+                
+                <!-- Masonry Grid -->
+                <div class="gallery-masonry" id="gallery-grid">
+                    <!-- Item 1: Wedding -->
+                    <div class="gallery-item" data-category="weddings">
+                        <img src="assets/hero.png" alt="Luxury Wedding Garland Setup">
+                        <div class="gallery-overlay">
+                            <span class="item-category">Weddings</span>
+                            <h4 class="item-title">Elegance in Gold & Ivory</h4>
+                            <span class="view-icon">🔍</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2: Birthday -->
+                    <div class="gallery-item" data-category="birthdays">
+                        <img src="assets/birthday.png" alt="Bespoke Birthday Balloon Backdrop">
+                        <div class="gallery-overlay">
+                            <span class="item-category">Birthdays</span>
+                            <h4 class="item-title">Amelia's 30th Champagne Party</h4>
+                            <span class="view-icon">🔍</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3: Dinner / Table Setting (Decor) -->
+                    <div class="gallery-item" data-category="decor">
+                        <img src="assets/about.png" alt="Luxury Table Setup Details">
+                        <div class="gallery-overlay">
+                            <span class="item-category">Decorations</span>
+                            <h4 class="item-title">Rose Petal Table Styling</h4>
+                            <span class="view-icon">🔍</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4: Date Night -->
+                    <div class="gallery-item" data-category="date-night">
+                        <img src="assets/date.png" alt="Lakefront Candlelit Dinner Deck">
+                        <div class="gallery-overlay">
+                            <span class="item-category">Date Night</span>
+                            <h4 class="item-title">Serene Lakeside Proposal Date</h4>
+                            <span class="view-icon">🔍</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 5: Baby Shower -->
+                    <div class="gallery-item" data-category="babyshower">
+                        <img src="assets/babyshower.png" alt="Baby Shower Decor Backdrop">
+                        <div class="gallery-overlay">
+                            <span class="item-category">Baby Shower</span>
+                            <h4 class="item-title">Whimsical Pastel Balloon Clouds</h4>
+                            <span class="view-icon">🔍</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 6: Chandelier Decor -->
+                    <div class="gallery-item" data-category="decor">
+                        <img src="assets/decor.png" alt="Hanging Crystal Chandelier Decor">
+                        <div class="gallery-overlay">
+                            <span class="item-category">Decorations</span>
+                            <h4 class="item-title">Dior Inspired Crystal Forest</h4>
+                            <span class="view-icon">🔍</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Lightbox Modal -->
+        <div id="lightbox" class="lightbox">
+            <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+            <button class="lightbox-nav lightbox-prev" aria-label="Previous Image">&#10094;</button>
+            <div class="lightbox-content">
+                <img id="lightbox-img" src="" alt="Expanded View">
+                <div class="lightbox-caption">
+                    <span id="lightbox-category" class="item-category">Category</span>
+                    <h4 id="lightbox-title" class="item-title">Image Title</h4>
+                </div>
+            </div>
+            <button class="lightbox-nav lightbox-next" aria-label="Next Image">&#10095;</button>
+        </div>
+
+        <!-- Event Process Timeline -->
+        <section id="process" class="process-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">THE JOURNEY</span>
+                    <h2 class="section-title">How We Plan Your Perfect Day</h2>
+                    <p class="section-subtitle">A seamless, collaborative, and worry-free planning journey from concept to cleanup.</p>
+                </div>
+                
+                <div class="process-timeline-wrapper">
+                    <!-- SVG Connector Line (Animated in JS/CSS on scroll) -->
+                    <div class="process-line-bg">
+                        <div class="process-line-fill" id="process-line-fill"></div>
+                    </div>
+                    
+                    <div class="process-steps">
+                        <!-- Step 1 -->
+                        <div class="process-step fade-in-up" data-step="1">
+                            <div class="step-badge">1</div>
+                            <div class="step-card glass-card">
+                                <h3 class="step-title">Consultation</h3>
+                                <p class="step-text">We connect in person or over coffee to understand your vision, theme dreams, preferences, and estimated budget scope.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="process-step fade-in-up" data-step="2">
+                            <div class="step-badge">2</div>
+                            <div class="step-card glass-card">
+                                <h3 class="step-title">Planning</h3>
+                                <p class="step-text">Our managers draft a detailed project timeline, vendor requirements, and create transparent layout proposals.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="process-step fade-in-up" data-step="3">
+                            <div class="step-badge">3</div>
+                            <div class="step-card glass-card">
+                                <h3 class="step-title">Design</h3>
+                                <p class="step-text">We create 3D renders, mood boards, monogram graphics, floral styling drafts, and finalize color swatch selections.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="process-step fade-in-up" data-step="4">
+                            <div class="step-badge">4</div>
+                            <div class="step-card glass-card">
+                                <h3 class="step-title">Execution</h3>
+                                <p class="step-text">Our fabrication and production teams assemble stages, arrange lighting grids, and custom craft floral bouquets.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="process-step fade-in-up" data-step="5">
+                            <div class="step-badge">5</div>
+                            <div class="step-card glass-card">
+                                <h3 class="step-title">Celebration</h3>
+                                <p class="step-text">You walk into a breathtaking dream setting and celebrate. We handle post-event coordination and wrap-up.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="testimonials-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">REVIEWS</span>
+                    <h2 class="section-title">Love Stories & Words of Praise</h2>
+                    <p class="section-subtitle">Hear directly from the couples and clients who trusted P&D with their dreams.</p>
+                </div>
+                
+                <div class="carousel-container">
+                    <div class="carousel-track" id="testimonial-track">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-card glass-card active">
+                            <div class="quote-mark">“</div>
+                            <p class="testimonial-text">
+                                Working with P&D Events was the best decision we made for our wedding. They took my vague Pinterest board and transformed it into a Dior-style fairy garden. The champagne gold and ivory themes looked incredibly expensive and polished. Our guests are still talking about the chandelier setup!
+                            </p>
+                            <div class="client-rating">★★★★★</div>
+                            <div class="client-info">
+                                <div class="client-avatar">RK</div>
+                                <div class="client-details">
+                                    <h4 class="client-name">Rohan & Kiara</h4>
+                                    <span class="client-event">Luxury Wedding Ceremony</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="quote-mark">“</div>
+                            <p class="testimonial-text">
+                                P&D planned my wife's 30th birthday dinner. The lakeside deck setting, floating lanterns, and floral arrangements were so romantic. The team executed the decor on time and strictly followed the mood board. Absolute professionals and worth every rupee of their budget.
+                            </p>
+                            <div class="client-rating">★★★★★</div>
+                            <div class="client-info">
+                                <div class="client-avatar">AS</div>
+                                <div class="client-details">
+                                    <h4 class="client-name">Anand Sharma</h4>
+                                    <span class="client-event">Romantic Surprise Dinner Date</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 3 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="quote-mark">“</div>
+                            <p class="testimonial-text">
+                                I requested a custom pastel themed baby shower at very short notice. P&D Events handled the planning with absolute ease. The balloon arch, organic flowers, and custom photo backdrop were perfect. They are extremely polite, creative, and highly recommended.
+                            </p>
+                            <div class="client-rating">★★★★★</div>
+                            <div class="client-info">
+                                <div class="client-avatar">MP</div>
+                                <div class="client-details">
+                                    <h4 class="client-name">Meera Patel</h4>
+                                    <span class="client-event">Baby Shower Celebration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Controls -->
+                    <div class="carousel-dots" id="carousel-dots">
+                        <button class="dot-btn active" data-slide="0"></button>
+                        <button class="dot-btn" data-slide="1"></button>
+                        <button class="dot-btn" data-slide="2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Showcase -->
+        <section id="instagram" class="instagram-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">SOCIAL FEED</span>
+                    <h2 class="section-title">Follow Our Beautiful Journey</h2>
+                    <p class="section-subtitle">Catch daily wedding inspiration, decor reveals, and behind-the-scenes event styling.</p>
+                </div>
+                
+                <div class="instagram-grid">
+                    <!-- Post 1 -->
+                    <a href="https://instagram.com" target="_blank" class="insta-post fade-in-up">
+                        <img src="assets/hero.png" alt="Insta Post - Wedding Stage close-up">
+                        <div class="insta-hover">
+                            <span>❤️ 342 &nbsp;&nbsp; 💬 18</span>
+                        </div>
+                    </a>
+                    <!-- Post 2 -->
+                    <a href="https://instagram.com" target="_blank" class="insta-post fade-in-up">
+                        <img src="assets/about.png" alt="Insta Post - Table dining details">
+                        <div class="insta-hover">
+                            <span>❤️ 198 &nbsp;&nbsp; 💬 5</span>
+                        </div>
+                    </a>
+                    <!-- Post 3 -->
+                    <a href="https://instagram.com" target="_blank" class="insta-post fade-in-up">
+                        <img src="assets/birthday.png" alt="Insta Post - Birthday cake table">
+                        <div class="insta-hover">
+                            <span>❤️ 289 &nbsp;&nbsp; 💬 12</span>
+                        </div>
+                    </a>
+                    <!-- Post 4 -->
+                    <a href="https://instagram.com" target="_blank" class="insta-post fade-in-up">
+                        <img src="assets/date.png" alt="Insta Post - Lake view canopy styling">
+                        <div class="insta-hover">
+                            <span>❤️ 512 &nbsp;&nbsp; 💬 29</span>
+                        </div>
+                    </a>
+                    <!-- Post 5 -->
+                    <a href="https://instagram.com" target="_blank" class="insta-post fade-in-up">
+                        <img src="assets/babyshower.png" alt="Insta Post - Pastel balloon flower decor">
+                        <div class="insta-hover">
+                            <span>❤️ 423 &nbsp;&nbsp; 💬 16</span>
+                        </div>
+                    </a>
+                    <!-- Post 6 -->
+                    <a href="https://instagram.com" target="_blank" class="insta-post fade-in-up">
+                        <img src="assets/decor.png" alt="Insta Post - Candlelit roses detail">
+                        <div class="insta-hover">
+                            <span>❤️ 305 &nbsp;&nbsp; 💬 11</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="text-center mt-5">
+                    <a href="https://instagram.com" target="_blank" class="btn btn-outline">
+                        <span>Follow Us on Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">COMMON INQUIRIES</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Here are the answers to the questions we receive most often from clients.</p>
+                </div>
+                
+                <div class="faq-accordion-container">
+                    <!-- Q1 -->
+                    <div class="faq-item fade-in-up">
+                        <button class="faq-question">
+                            <span>What is your average booking pricing structure?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Our custom event styling packages generally begin around ₹2,00,000 for boutique setups, and complete grand luxury wedding planning ranges between ₹5,00,000 and ₹15,00,000 depending on floral volumes, venue size, lighting, and custom structural builds.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Q2 -->
+                    <div class="faq-item fade-in-up">
+                        <button class="faq-question">
+                            <span>How far in advance should we book P&D Events?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>For large luxury weddings, we recommend booking our team 4 to 8 months in advance to secure prime dates and ensure structural fabrication timelines. For smaller dates and baby showers, we suggest 3 to 6 weeks in advance.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="faq-item fade-in-up">
+                        <button class="faq-question">
+                            <span>Do you provide customized decoration or do we select from preset catalogs?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We pride ourselves on crafting 100% bespoke theme designs. While we can draw inspiration from our rich past portfolio, our design team will draft a completely custom mood board, monogram layout, and layout concept specifically suited to your dreams.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="faq-item fade-in-up">
+                        <button class="faq-question">
+                            <span>What is your booking cancellation and postponement policy?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The initial booking advance (typically 30%) is non-refundable as it covers design rendering, date lock, and floral booking. If you postpone the date at least 30 days before, we will try to accommodate your new date with no fee depending on schedule availability.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q5 -->
+                    <div class="faq-item fade-in-up">
+                        <button class="faq-question">
+                            <span>Do you work only at select partner venues, or can you style any venue?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We can design and plan events at any venue—whether it's a 5-star hotel banquet, a private heritage lawn, a beachside resort, or even a cozy deck at your family estate. Our structural engineers perform site audits to ensure safe and stunning setups.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q6 -->
+                    <div class="faq-item fade-in-up">
+                        <button class="faq-question">
+                            <span>Do you manage sound, catering, and other vendors too?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we offer Complete Event Management which covers vendor coordination (premium caterers, sound, LED walls, photographers, and anchor artists) to guarantee that all agencies align with the design theme and timeline of your celebration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking CTA Section -->
+        <section class="booking-cta-section">
+            <div class="container">
+                <div class="booking-cta-box glass-card text-center fade-in-up">
+                    <span class="cta-badge">LET'S COLLABORATE</span>
+                    <h2 class="cta-title">Let's Create Your Perfect Celebration</h2>
+                    <p class="cta-subtitle">Let our award-winning designers guide you. Plan your dream wedding or private party with absolute ease.</p>
+                    
+                    <div class="cta-actions">
+                        <a href="#contact" class="btn btn-gold btn-lg cta-btn">
+                            <span>Book Consultation</span>
+                        </a>
+                        <a href="tel:+917990159381" class="btn btn-outline-white btn-lg">
+                            <span>Call: +91 7990159381</span>
+                        </a>
+                        <a href="https://wa.me/917990159381?text=Hello%20P%26D%20Events,%20I%20would%20like%20to%20plan%20my%20event." target="_blank" class="btn btn-whatsapp btn-lg">
+                            <span class="whatsapp-icon">💬</span>
+                            <span>WhatsApp Us</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Left: Contact Details and Map -->
+                    <div class="contact-details-col fade-in-up">
+                        <span class="section-badge">GET IN TOUCH</span>
+                        <h2 class="section-title">Ready to Begin Planning?</h2>
+                        <p class="about-description">
+                            Reach out to our offices via phone or WhatsApp, or fill out the booking request form. Our designers respond within 24 hours to schedule a complimentary phone consultation.
+                        </p>
+                        
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <div class="info-icon">📞</div>
+                                <div class="info-content">
+                                    <h4>Call/WhatsApp Details</h4>
+                                    <p><a href="tel:+917990159381">+91 7990159381</a></p>
+                                    <p><a href="tel:+919327120182">+91 9327120182</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="info-icon">✉️</div>
+                                <div class="info-content">
+                                    <h4>Email Inquiries</h4>
+                                    <p>inquiry@panddevents.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="info-icon">📍</div>
+                                <div class="info-content">
+                                    <h4>Luxury Design Studio</h4>
+                                    <p>402 Royal Ivory Plaza, Luxury Lane, Sector 9, Ahmedabad, Gujarat, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Styled Google Map Placeholder -->
+                        <div class="mock-map">
+                            <div class="map-overlay">
+                                <div class="map-marker">📍</div>
+                                <div class="map-tooltip">
+                                    <strong>P&D Events Studio</strong>
+                                    <span>Sector 9, Ahmedabad</span>
+                                </div>
+                            </div>
+                            <!-- Styled SVG Map Background representing grids -->
+                            <svg class="map-grid-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                <line x1="0" y1="20" x2="100" y2="20" stroke="#FAF8F5" stroke-opacity="0.1" />
+                                <line x1="0" y1="50" x2="100" y2="50" stroke="#FAF8F5" stroke-opacity="0.1" />
+                                <line x1="0" y1="80" x2="100" y2="80" stroke="#FAF8F5" stroke-opacity="0.1" />
+                                <line x1="30" y1="0" x2="30" y2="100" stroke="#FAF8F5" stroke-opacity="0.1" />
+                                <line x1="70" y1="0" x2="70" y2="100" stroke="#FAF8F5" stroke-opacity="0.1" />
+                                <path d="M 0 50 Q 30 30 70 80 T 100 50" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="1.5" />
+                                <path d="M 20 0 Q 50 50 80 100" fill="none" stroke="#B76E79" stroke-opacity="0.1" stroke-width="1" />
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Form -->
+                    <div class="contact-form-col fade-in-up-delay">
+                        <form id="booking-form" class="booking-form glass-card" novalidate>
+                            <h3 class="form-title">Consultation Request</h3>
+                            <p class="form-subtitle">Fill in your details, and a designer will call you back.</p>
+                            
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="e.g. Kiara Patel">
+                                <span class="error-msg" id="name-error">Please enter your name.</span>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="e.g. 7990159381">
+                                    <span class="error-msg" id="phone-error">Please enter a valid 10-digit number.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="e.g. kiara@example.com">
+                                    <span class="error-msg" id="email-error">Please enter a valid email.</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="event-type">Event Category *</label>
+                                    <select id="event-type" name="event-type" required>
+                                        <option value="" disabled selected>Select Category</option>
+                                        <option value="Wedding">Luxury Wedding</option>
+                                        <option value="Birthday">Birthday Celebration</option>
+                                        <option value="Baby Shower">Baby Shower</option>
+                                        <option value="Date Night">Romantic Date Night</option>
+                                        <option value="Anniversary">Anniversary Celebration</option>
+                                        <option value="Proposal">Proposal Planning</option>
+                                        <option value="Engagement">Engagement Ceremony</option>
+                                        <option value="Decor">Customized Decor</option>
+                                    </select>
+                                    <span class="error-msg" id="event-type-error">Please select a category.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="budget">Approx. Budget Range *</label>
+                                    <select id="budget" name="budget" required>
+                                        <option value="" disabled selected>Select Range</option>
+                                        <option value="Under 2L">Under ₹2,00,000</option>
+                                        <option value="2L - 5L">₹2,00,000 - ₹5,00,000</option>
+                                        <option value="5L - 10L">₹5,00,000 - ₹10,00,000</option>
+                                        <option value="Above 10L">Above ₹10,00,000</option>
+                                    </select>
+                                    <span class="error-msg" id="budget-error">Please select a budget range.</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Describe Your Dream Celebration *</label>
+                                <textarea id="message" name="message" required placeholder="Tell us about the venue, colors, floral ideas, and target dates..."></textarea>
+                                <span class="error-msg" id="message-error">Please write a small description.</span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-gold btn-full cta-btn">
+                                <span>Submit Consultation Request</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Logo and Tagline -->
+                <div class="footer-col-logo">
+                    <a href="#hero" class="logo">
+                        <img src="assets/logo.png" alt="P&D EVENTS Logo" class="logo-img" style="height: 55px; width: auto; object-fit: contain;">
+                    </a>
+                    <p class="footer-tagline">Planning Events Of Your Dream. Providing unforgettable, luxury-focused experiences that create legacy memories.</p>
+                </div>
+                
+                <!-- Col 2: Navigation Links -->
+                <div class="footer-col-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Our Story</a></li>
+                        <li><a href="#services">Bespoke Services</a></li>
+                        <li><a href="#gallery">Portfolio Gallery</a></li>
+                        <li><a href="#testimonials">Reviews & Praise</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3: Services Shortlist -->
+                <div class="footer-col-services">
+                    <h4>Bespoke Services</h4>
+                    <ul>
+                        <li><a href="#services">Luxury Weddings</a></li>
+                        <li><a href="#services">Birthday Parties</a></li>
+                        <li><a href="#services">Baby Showers</a></li>
+                        <li><a href="#services">Romantic Date Nights</a></li>
+                        <li><a href="#services">Custom Decorations</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 4: Social Icons -->
+                <div class="footer-col-social">
+                    <h4>Follow Our Designs</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+                        <a href="https://pinterest.com" target="_blank" aria-label="Pinterest">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 P&D EVENTS. All Rights Reserved. Designed by Luxury UI Studio.</p>
+                <div class="footer-contacts">
+                    <span>Contact: +91 7990159381, +91 9327120182</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Success Dialog for form submission -->
+    <div id="success-dialog" class="success-dialog">
+        <div class="dialog-box glass-card text-center">
+            <div class="dialog-icon">✓</div>
+            <h3 class="dialog-title font-serif">Thank You</h3>
+            <p class="dialog-text">Your consultation request has been received. One of our designers will get in touch with you shortly.</p>
+            <button id="dialog-close-btn" class="btn btn-gold"><span>Close</span></button>
+        </div>
+    </div>
+
+    <!-- Mobile Sticky Book Now / WhatsApp bottom widget -->
+    <div class="mobile-sticky-bar">
+        <a href="#contact" class="sticky-action-btn sticky-book">
+            <span>Book Consultation</span>
+        </a>
+        <a href="https://wa.me/917990159381?text=Hello%20P%26D%20Events" target="_blank" class="sticky-action-btn sticky-wa">
+            <span>WhatsApp Us</span>
+        </a>
+    </div>
+
+    <!-- Vanilla Javascript File -->
+    <script src="script.js"></script>
+</body>
+</html>
